@@ -1,0 +1,135 @@
+.contact-section {
+  padding-top: 60px;
+}
+
+.contact-card {
+  max-width: 900px;
+  margin-inline: auto;
+  padding: 65px;
+  text-align: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.contact-card .section-title {
+  max-width: 650px;
+  margin: 22px auto;
+}
+
+.contact-description {
+  max-width: 580px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.contact-main-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+  padding: 15px 24px;
+  color: var(--bg-primary);
+  background: var(--accent);
+  border-radius: 10px;
+  font-weight: 700;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-main-button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-3px);
+}
+
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 55px;
+  text-align: left;
+}
+
+.contact-method {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 18px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: border-color 0.3s ease;
+}
+
+.contact-method:hover {
+  border-color: var(--accent);
+}
+
+.contact-method-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  color: var(--accent);
+  background: rgba(184, 243, 107, 0.1);
+  border-radius: 10px;
+}
+
+.contact-method > div:nth-child(2) {
+  min-width: 0;
+}
+
+.contact-method span {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.contact-method p {
+  margin-top: 5px;
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-arrow {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: var(--text-muted);
+}
+
+.contact-brand-icon {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .contact-card {
+    padding: 45px 25px;
+  }
+
+  .contact-methods {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: 35px 18px;
+  }
+
+  .contact-description {
+    font-size: 0.9rem;
+  }
+
+  .contact-main-button {
+    width: 100%;
+    padding: 14px;
+  }
+}
+
