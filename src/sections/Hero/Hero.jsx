@@ -19,7 +19,7 @@ function Hero() {
           </p>
 
           <h1>
-            Hello, I'm <span className="text-accent">Your Name.</span>
+            Hello, I'm <span className="text-accent">Tinsae</span>
             <br />I build things for the web.
           </h1>
 
@@ -44,11 +44,19 @@ function Hero() {
           <div className="hero-socials">
             <span>Find me on</span>
 
-            <a href="https://github.com/" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/tin-blip"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub ↗
             </a>
 
-            <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+            <a
+              href="https://www.linkedin.com/in/tinsae-fekadu/"
+              target="_blank"
+              rel="noreferrer"
+            >
               LinkedIn ↗
             </a>
           </div>
@@ -78,7 +86,7 @@ function Hero() {
               </p>
               <p>
                 <span>02</span> &nbsp; name:{" "}
-                <span className="code-green">'Your Name'</span>,
+                <span className="code-green">'Tinsae Fekadu'</span>,
               </p>
               <p>
                 <span>03</span> &nbsp; interests: [
@@ -114,11 +122,6 @@ function Hero() {
           </div>
         </motion.div>
       </div>
-
-      <a href="#about" className="hero-scroll">
-        <span>SCROLL TO EXPLORE</span>
-        <ArrowDown size={16} />
-      </a>
     </section>
   );
 }

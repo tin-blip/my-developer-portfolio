@@ -6,18 +6,18 @@ const contactMethods = [
   {
     icon: Mail,
     label: "Email",
-    value: "your.email@example.com",
-    link: "mailto:your.email@example.com",
+    value: "tinsaefekadu554@gmail.com",
+    link: "mailto:tinsaefekadu554@gmail.com",
   },
   {
     label: "GitHub",
     value: "Explore my repositories",
-    link: "https://github.com/yourusername",
+    link: "https://github.com/tin-blip",
   },
   {
     label: "LinkedIn",
     value: "Connect professionally",
-    link: "https://www.linkedin.com/in/yourusername",
+    link: "https://www.linkedin.com/in/tinsae-fekadu/",
   },
 ];
 

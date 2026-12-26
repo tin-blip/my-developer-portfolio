@@ -15,7 +15,7 @@ function Projects() {
       description:
         "A conversational AI application with persistent chat history, a React interface, and a backend connected to the Gemini API.",
       technologies: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
-      github: "",
+      github: "https://github.com/tin-blip/chatgpt-clone",
       demo: "",
     },
     {
@@ -30,11 +30,11 @@ function Projects() {
     },
     {
       number: "03",
-      title: "Credit Risk Analytics",
-      category: "Machine Learning",
+      title: "Netflix Clone",
+      category: "Full-Stack Development",
       description:
-        "A credit risk modeling project involving feature engineering, model tracking, and an API for serving predictions.",
-      technologies: ["Python", "FastAPI", "MLflow", "Docker"],
+        "A Netflix-inspired streaming platform interface featuring a modern layout, movie and TV show sections, and a responsive user experience.",
+      technologies: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
       github: "",
       demo: "",
     },
@@ -45,17 +45,17 @@ function Projects() {
       description:
         "A machine learning project focused on analyzing transaction data and identifying potentially fraudulent activity.",
       technologies: ["Python", "Pandas", "Machine Learning"],
-      github: "",
+      github: "https://github.com/tin-blip/fraud-detection",
       demo: "",
     },
     {
       number: "05",
-      title: "Financial Inclusion Forecast",
-      category: "Data Analytics",
+      title: "Credit Risk Analytics",
+      category: "Machine Learning",
       description:
-        "A data analysis and forecasting project exploring financial inclusion patterns and trends.",
-      technologies: ["Python", "Pandas", "Data Analysis"],
-      github: "",
+        "A credit risk modeling project involving feature engineering, model tracking, and an API for serving predictions.",
+      technologies: ["Python", "FastAPI", "MLflow", "Docker"],
+      github: "https://github.com/tin-blip/credit-risk-model",
       demo: "",
     },
     {
@@ -65,7 +65,7 @@ function Projects() {
       description:
         "An analytical project exploring historical Brent crude oil price data and market trends.",
       technologies: ["Python", "Pandas", "Data Visualization"],
-      github: "",
+      github: "https://github.com/tin-blip/brent-oil-analysis",
       demo: "",
     },
   ];

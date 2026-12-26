@@ -10,6 +10,7 @@ function Navbar() {
         { name: 'About', href: '#about' },
         { name: 'Skills', href: '#skills' },
         { name: 'Projects', href: '#projects' },
+        { name: 'My Journey', href: '#experience' },
         { name: 'Contact', href: '#contact' },
     ];
 
@@ -17,7 +18,7 @@ function Navbar() {
         <header className="navbar">
             <div className="container navbar-inner">
         <a href="#home" className="navbar-logo">
-            Tinsae<span className="text-accent">Fekadu</span>.
+            Tinsae<span className="text-accent"> Fekadu</span>
         </a>
 
         <nav className={`navbar-links ${isMenuOpen ? 'active' : ''}`}>
