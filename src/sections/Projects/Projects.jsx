@@ -25,17 +25,17 @@ function Projects() {
       description:
         "A collaborative forum application featuring authentication and backend services, with AI-powered document question-answering functionality.",
       technologies: ["React", "Node.js", "MySQL", "REST API"],
-      github: "",
+      github: "https://github.com/tin-blip/Evangadi-Forum",
       demo: "",
     },
     {
       number: "03",
       title: "Netflix Clone",
-      category: "Full-Stack Development",
+      category: "Frontend Development",
       description:
         "A Netflix-inspired streaming platform interface featuring a modern layout, movie and TV show sections, and a responsive user experience.",
-      technologies: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
-      github: "",
+      technologies: ["React", "Javascript", "CSS3", "TMDB API"],
+      github: "https://github.com/tin-blip/netflix-clone",
       demo: "",
     },
     {
