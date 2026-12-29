@@ -16,7 +16,7 @@ function Projects() {
         "A conversational AI application with persistent chat history, a React interface, and a backend connected to the Gemini API.",
       technologies: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
       github: "https://github.com/tin-blip/chatgpt-clone",
-      demo: "",
+      demo: "https://tinsaedev.com/chatgpt",
     },
     {
       number: "02",
@@ -26,7 +26,7 @@ function Projects() {
         "A collaborative forum application featuring authentication and backend services, with AI-powered document question-answering functionality.",
       technologies: ["React", "Node.js", "MySQL", "REST API"],
       github: "https://github.com/tin-blip/Evangadi-Forum",
-      demo: "",
+      demo: "https://tinsaedev.com/Evangadi-forum",
     },
     {
       number: "03",
@@ -36,7 +36,7 @@ function Projects() {
         "A Netflix-inspired streaming platform interface featuring a modern layout, movie and TV show sections, and a responsive user experience.",
       technologies: ["React", "Javascript", "CSS3", "TMDB API"],
       github: "https://github.com/tin-blip/netflix-clone",
-      demo: "",
+      demo: "https://tinsaedev.com/netflix",
     },
     {
       number: "04",
